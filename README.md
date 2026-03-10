@@ -66,7 +66,7 @@ This keeps the communication model simple, while taking into account the regiona
 
 ## How to initialize and run
 
-1. Edit `terraform.tfvars` and replace the SSH key placeholder with a real public key.
+1. Edit `terraform.tfvars` and replace the SSH key placeholder with a real public key. Replace `ssh_source_address_prefix` with local IP address.
 
 2. Initialize Terraform:
 
